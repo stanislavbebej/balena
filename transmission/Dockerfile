@@ -1,3 +1,3 @@
-FROM linuxserver/transmission:4.1.4@sha256:3a8ecd4ebbc9ec657ccddba674a067db20eb28a25d61146698580d724599c7cb
+FROM linuxserver/transmission:4.1.4@sha256:dcb8d17da64dbcdcb3662a3dbaa491d864d0f3eb6f8c0701244a25a61abf0da9
 
 COPY settings.json /defaults/settings.json
